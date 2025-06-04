@@ -1,0 +1,79 @@
+import { use, useEffect, useState } from "react";
+import { toast } from "react-toastify";
+import GroupRow from "../components/GroupRow";
+import { AuthContext } from "../providers/AuthProvider";
+
+const MyGroups = () => {
+    const [myGroups, setMyGroups] = useState([]);
+    const { user } = use(AuthContext);
+
+    useEffect(() => {
+        fetch(`http://localhost:3000/my-group/${user?.email}`)
+            .then((res) => res.json())
+            .then((data) => setMyGroups(data));
+    }, [user?.email]);
+
+    const handleDelete = (id) => {
+        const alert = window.confirm("Are you sure you want to delete this group?");
+        if (alert) {
+            fetch(`http://localhost:3000/group/${id}`, {
+                method: "DELETE",
+            })
+                .then((res) => res.json())
+                .then((data) => {
+                    if (data.deletedCount) {
+                        const filteredArray = myGroups.filter((group) => group._id !== id);
+                        setMyGroups(filteredArray);
+                        toast.success("Group Deleted Successfully");
+                    }
+                });
+        }
+    };
+
+    return (
+        <section className="container px-4 mx-auto py-10">
+            <div className="flex items-center gap-x-3">
+                <h2 className="text-2xl font-bold text-gray-800 ">My Groups</h2>
+            </div>
+
+            <div className="mt-6 overflow-x-auto">
+                <table className="min-w-full divide-y divide-gray-200">
+                    <thead className="bg-gray-50">
+                        <tr>
+                            <th className="py-3.5 px-4 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                <div className="flex items-center gap-x-3">
+                                    <span>Group Name</span>
+                                </div>
+                            </th>
+                            <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                Pickup Location
+                            </th>
+                            <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                Quantity
+                            </th>
+                            <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                Expiry Date
+                            </th>
+                            <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                Status
+                            </th>
+                            <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                Additional Notes
+                            </th>
+                            <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
+                                Edit
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody className="bg-white divide-y divide-gray-200">
+                        {myGroups?.map((group) => (
+                            <GroupRow key={group._id} handleDelete={handleDelete} group={group} />
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    );
+};
+
+export default MyGroups;

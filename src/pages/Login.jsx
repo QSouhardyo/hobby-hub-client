@@ -43,18 +43,10 @@ const Login = () => {
 
     return (
         <div className="my-10 flex justify-center items-center">
-            <div className="flex w-full max-w-sm mx-auto overflow-hidden bg-white rounded-lg shadow-lg  lg:max-w-4xl ">
-                <div
-                    className="hidden bg-cover bg-center lg:block lg:w-1/2"
-                    style={{
-                        backgroundImage: `url('https://img.freepik.com/free-photo/top-view-meals-tasty-yummy-different-pastries-dishes-brown-surface_140725-14554.jpg?t=st=1715277168~exp=1715280768~hmac=22541d960610aa693b041cae480732201a3ed598c14a77135ec6fe0d84c07e68&w=740')`,
-                    }}
-                ></div>
+            <div className="flex w-full max-w-sm mx-auto overflow-hidden bg-white rounded-lg  lg:max-w-4xl ">
 
-                <div className="w-full px-6 py-8 md:px-8 lg:w-1/2">
-                    <div className="flex justify-center mx-auto">
-                        <img className="md:w-20 md:h-20 w-16" src="" alt="" />
-                    </div>
+
+                <div className="w-full px-72 py-8  ">
 
                     <p className="mt-3 text-xl text-center text-gray-600 ">
                         Welcome back!
@@ -137,7 +129,7 @@ const Login = () => {
                         <div className="mt-6">
                             <button
                                 type="submit"
-                                className="w-full px-6 py-3 text-sm font-medium tracking-wide text-white capitalize transition-colors duration-300 transform bg-[#ED4C67] rounded-lg hover:bg-[#B53471]"
+                                className="w-full px-6 py-3 text-sm font-medium tracking-wide text-white capitalize transition-colors duration-300 transform bg-blue-700 rounded-lg "
                             >
                                 Sign In
                             </button>

@@ -48,11 +48,9 @@ const Register = () => {
 
     return (
         <div className="my-10 flex justify-center items-center">
-            <div className="flex w-full max-w-sm mx-auto overflow-hidden bg-white rounded-lg shadow-lg  lg:max-w-4xl ">
-                <div className="w-full px-6 py-8 md:px-8 lg:w-1/2">
-                    <div className="flex justify-center mx-auto">
-                        <img className="md:w-20 md:h-20 w-16 h-16" src="" alt="" />
-                    </div>
+            <div className="flex w-full max-w-sm mx-auto overflow-hidden bg-white rounded-lg   lg:max-w-4xl ">
+                <div className="w-full px-6 py-8 md:px-8 lg:px-72">
+
 
                     <p className="mt-3 text-xl text-center text-gray-600 ">
                         Get Your Free Account Now.
@@ -165,7 +163,7 @@ const Register = () => {
                         <div className="mt-6">
                             <button
                                 type="submit"
-                                className="w-full px-6 py-3 text-sm font-medium tracking-wide text-white capitalize transition-colors duration-300 transform bg-[#ED4C67] rounded-lg hover:bg-[#B53471]"
+                                className="w-full px-6 py-3 text-sm font-medium tracking-wide text-white capitalize transition-colors duration-300 transform bg- rounded-lg "
                             >
                                 Sign Up
                             </button>
@@ -185,12 +183,7 @@ const Register = () => {
                         <span className="w-1/5 border-b  md:w-1/4"></span>
                     </div>
                 </div>
-                <div
-                    className="hidden bg-cover bg-center lg:block lg:w-1/2"
-                    style={{
-                        backgroundImage: `url('https://img.freepik.com/free-photo/well-done-steak-homemade-potatoes_140725-3989.jpg?t=st=1715277704~exp=1715281304~hmac=ab955309f2e7802b55d5bb5f34710a8b460cf30c5b0ad9169f5ec63effbfbc7f&w=740')`,
-                    }}
-                ></div>
+
             </div>
         </div>
     );

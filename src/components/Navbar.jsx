@@ -23,8 +23,8 @@ const Navbar = () => {
                 to={"/"}
                 className="flex md:hidden btn btn-ghost text-3xl font-bold"
             >
-                <img className="w-10 h-10 rounded-full" src="" alt="logo" />
-                Comfort<span className="text-[#ED4C67]">Bites</span>
+                <img className="w-10 h-10 rounded-full" src="https://i.ibb.co/B5LB66MJ/White-Black-Elegant-Concept-Football-Club-Logo.png" alt="logo" />
+                Hobby<span className="text-blue-700">Hub</span>
             </Link>
             <div className="navbar bg-base-100">
                 <div className="navbar-start">
@@ -58,8 +58,8 @@ const Navbar = () => {
                                     to={"/"}
                                     className={({ isActive }) =>
                                         isActive
-                                            ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg w-full inline-block"
-                                            : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            ? "bg-blue-700 text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg w-full inline-block"
                                     }
                                 >
                                     Home
@@ -70,8 +70,8 @@ const Navbar = () => {
                                     to={"/all-groups"}
                                     className={({ isActive }) =>
                                         isActive
-                                            ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg w-full inline-block"
-                                            : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            ? "bg-blue-700 text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg w-full inline-block"
                                     }
                                 >
                                     All Groups
@@ -82,8 +82,8 @@ const Navbar = () => {
                                     to={"/add-group"}
                                     className={({ isActive }) =>
                                         isActive
-                                            ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg w-full inline-block"
-                                            : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            ? "bg-blue-700 text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg w-full inline-block"
                                     }
                                 >
                                     Add Group
@@ -94,8 +94,8 @@ const Navbar = () => {
                                     to={"/my-groups"}
                                     className={({ isActive }) =>
                                         isActive
-                                            ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg w-full inline-block"
-                                            : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            ? "bg-blue-700 text-white px-3 py-2 rounded-lg w-full inline-block"
+                                            : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg w-full inline-block"
                                     }
                                 >
                                     My Groups
@@ -107,8 +107,8 @@ const Navbar = () => {
                         to={"/"}
                         className="hidden md:flex btn btn-ghost text-3xl font-bold"
                     >
-                        <img className="w-10 h-10 rounded-full" src="" alt="logo" />
-                        Comfort<span className="text-[#ED4C67]">Bites</span>
+                        <img className="w-10 h-10 rounded-full" src="https://i.ibb.co/B5LB66MJ/White-Black-Elegant-Concept-Football-Club-Logo.png" alt="logo" />
+                        Hobby<span className="text-blue-700">Hub</span>
                     </Link>
                 </div>
                 <div className="navbar-center mx-auto hidden lg:flex">
@@ -118,8 +118,8 @@ const Navbar = () => {
                                 to={"/"}
                                 className={({ isActive }) =>
                                     isActive
-                                        ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg"
-                                        : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg"
+                                        ? "bg-blue-700 text-white px-3 py-2 rounded-lg"
+                                        : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg"
                                 }
                             >
                                 Home
@@ -130,8 +130,8 @@ const Navbar = () => {
                                 to={"/all-groups"}
                                 className={({ isActive }) =>
                                     isActive
-                                        ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg"
-                                        : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg"
+                                        ? "bg-blue-700 text-white px-3 py-2 rounded-lg"
+                                        : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg"
                                 }
                             >
                                 All Groups
@@ -142,8 +142,8 @@ const Navbar = () => {
                                 to={"/add-group"}
                                 className={({ isActive }) =>
                                     isActive
-                                        ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg"
-                                        : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg"
+                                        ? "bg-blue-700 text-white px-3 py-2 rounded-lg"
+                                        : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg"
                                 }
                             >
                                 Add Group
@@ -154,8 +154,8 @@ const Navbar = () => {
                                 to={"/my-groups"}
                                 className={({ isActive }) =>
                                     isActive
-                                        ? "bg-[#ED4C67] text-white px-3 py-2 rounded-lg"
-                                        : "hover:bg-[#ED4C67] hover:text-white px-3 py-2 rounded-lg"
+                                        ? "bg-blue-700 text-white px-3 py-2 rounded-lg"
+                                        : "hover:bg-blue-700 hover:text-white px-3 py-2 rounded-lg"
                                 }
                             >
                                 My Groups
@@ -178,7 +178,7 @@ const Navbar = () => {
                             </div>
                             <button
                                 onClick={handleSignOut}
-                                className="btn bg-[#ED4C67] text-white hover:bg-[#B53471]"
+                                className="btn bg-blue-700 text-white hover:bg-[#B53471]"
                             >
                                 Sign Out
                             </button>
@@ -186,7 +186,7 @@ const Navbar = () => {
                     ) : (
                         <Link
                             to={"/login"}
-                            className="btn bg-[#ED4C67] text-white hover:bg-[#B53471]"
+                            className="btn bg-blue-700 text-white hover:bg-[#B53471]"
                         >
                             Sign In
                         </Link>

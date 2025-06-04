@@ -26,7 +26,9 @@ const Router = createBrowserRouter([
             },
             {
                 path: "/group/:id",
-                element: <DetailsPage />,
+                element: (<PrivateRoute>
+                    <DetailsPage />
+                </PrivateRoute>),
                 loader: ({ params }) =>
                     fetch(`http://localhost:3000/group/${params.id}`),
             },

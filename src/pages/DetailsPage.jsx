@@ -11,7 +11,6 @@ const DetailsPage = () => {
         category,
         additional_notes,
         user_name,
-        user_image,
     } = groupData;
 
     console.log(groupData);
@@ -56,18 +55,12 @@ const DetailsPage = () => {
                     </p>
 
                     <div className="mt-6 sm:mt-10 flex items-center">
-                        <div className="flex-shrink-0">
-                            <img
-                                className="size-10 sm:h-14 sm:w-14 rounded-full object-cover"
-                                src={user_image}
-                                alt="Image Description"
-                            />
-                        </div>
 
                         <div className="ms-3 sm:ms-4">
                             <p className="sm:mb-1 font-semibold text-gray-800">{user_name}</p>
                         </div>
                     </div>
+                    <button className="btn btn-primary">Join</button>
                 </div>
             </div>
         </div>

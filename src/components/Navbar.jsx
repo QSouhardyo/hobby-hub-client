@@ -184,12 +184,21 @@ const Navbar = () => {
                             </button>
                         </div>
                     ) : (
-                        <Link
-                            to={"/login"}
-                            className="btn bg-blue-700 text-white hover:bg-[#B53471]"
-                        >
-                            Sign In
-                        </Link>
+                        <div>
+                            <Link
+                                to={"/login"}
+                                className="btn bg-blue-700 text-white "
+                            >
+                                Login
+                            </Link>
+                            <Link
+                                to={"/register"}
+                                className="btn bg-blue-700 text-white ml-2"
+                            >
+                                Register
+                            </Link>
+                        </div>
+
                     )}
                 </div>
             </div>

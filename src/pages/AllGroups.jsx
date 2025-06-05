@@ -9,11 +9,10 @@ const AllGroups = () => {
     return (
         <div>
             <div className="my-10">
-                <div className="text-center space-y-3">
+                <div className="text-center space-y-5">
                     <h1 className=" font-bold text-3xl">All Groups</h1>
-                    <p className="opacity-80">
-                        Discover a variety of fresh ingredients, culinary products, and menu
-                        offerings available for your culinary adventures.
+                    <p className="text-gray-500 text-center mx-40">
+                        Create your own hobby group and connect with like-minded individuals who share your passion — whether it's painting, running, writing, or any hobby that brings you joy
                     </p>
                 </div>
 

@@ -12,7 +12,7 @@ const UpdateGroup = () => {
         group_name,
         group_image,
         group_quantity,
-        location,
+        category,
         expired_date,
         additional_notes,
         status,
@@ -122,15 +122,15 @@ const UpdateGroup = () => {
                                         htmlFor="af-group-location"
                                         className="inline-block text-base font-semibold text-gray-600 mt-2.5"
                                     >
-                                        Pickup Location
+                                        Hobby Category
                                     </label>
                                 </div>
                             </div>
 
                             <div className="sm:col-span-9">
                                 <select
-                                    name="location"
-                                    defaultValue={location}
+                                    name="category"
+                                    defaultValue={category}
                                     className="py-2 px-3 pe-9 block w-full border-gray-200 shadow-sm text-sm rounded-lg focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
                                 >
                                     <option value="Dhaka">Dhaka</option>

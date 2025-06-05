@@ -52,8 +52,8 @@ const AddGroup = () => {
                                         id="af-group-name"
                                         type="text"
                                         name="group_name"
-                                        className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm -mt-px -ms-px first:rounded-t-lg last:rounded-b-lg sm:first:rounded-s-lg sm:mt-0 sm:first:ms-0 sm:first:rounded-se-none sm:last:rounded-es-none sm:last:rounded-e-lg text-sm relative focus:z-10 focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
-                                        placeholder="Enter Your group Name Here"
+                                        className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm -mt-px -ms-px first:rounded-t-lg last:rounded-b-lg sm:first:rounded-s-lg sm:mt-0 sm:first:ms-0 sm:first:rounded-se-none sm:last:rounded-es-none sm:last:rounded-e-lg text-sm relative focus:z-10   disabled:opacity-50 disabled:cursor-not-allowed"
+                                        placeholder="Enter Your Group Name Here"
                                         required
                                     />
                                 </div>
@@ -72,8 +72,8 @@ const AddGroup = () => {
 
                             <div className="sm:col-span-9">
                                 <select
-                                    defaultValue={"Dhaka"}
-                                    name="location"
+
+                                    name="category"
                                     className="py-2 px-3 pe-9 block w-full border-gray-200 shadow-sm text-sm rounded-lg focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
                                 >
                                     <option value="Drawing">Drawing & Painting</option>
@@ -101,7 +101,7 @@ const AddGroup = () => {
                                 <textarea
                                     id="af-group-notes"
                                     name="additional_notes"
-                                    className="py-2 px-3 block w-full border-gray-200 rounded-lg text-sm focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
+                                    className="py-2 px-3 block w-full border-gray-200 rounded-lg text-sm  disabled:opacity-50 disabled:cursor-not-allowed"
                                     rows="4"
                                     placeholder="Type your message..."
                                     required
@@ -123,8 +123,8 @@ const AddGroup = () => {
                                         id="af-group-name"
                                         type="text"
                                         name="group_name"
-                                        className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm -mt-px -ms-px first:rounded-t-lg last:rounded-b-lg sm:first:rounded-s-lg sm:mt-0 sm:first:ms-0 sm:first:rounded-se-none sm:last:rounded-es-none sm:last:rounded-e-lg text-sm relative focus:z-10 focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
-                                        placeholder="Enter Your group Name Here"
+                                        className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm -mt-px -ms-px first:rounded-t-lg last:rounded-b-lg sm:first:rounded-s-lg sm:mt-0 sm:first:ms-0 sm:first:rounded-se-none sm:last:rounded-es-none sm:last:rounded-e-lg text-sm relative focus:z-10  disabled:opacity-50 disabled:cursor-not-allowed"
+                                        placeholder="Enter Meet Location"
                                         required
                                     />
                                 </div>
@@ -145,8 +145,8 @@ const AddGroup = () => {
                                     id="af-group-quantity"
                                     type="number"
                                     name="group_quantity"
-                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
-                                    placeholder="Enter group Quantity"
+                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                                    placeholder="Enter Members"
                                     required
                                 />
                             </div>
@@ -165,7 +165,7 @@ const AddGroup = () => {
                                     <input
                                         type="date"
                                         name="expired_date"
-                                        className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
+                                        className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm disabled:opacity-50 disabled:cursor-not-allowed"
                                         required
                                     />
                                 </div>
@@ -185,20 +185,11 @@ const AddGroup = () => {
                                     id="af-group-image"
                                     type="url"
                                     name="group_image"
-                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm text-sm rounded-lg focus:border-[#ED4C67] focus:ring-[#ED4C67] disabled:opacity-50 disabled:cursor-not-allowed"
+                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm text-sm rounded-lg disabled:opacity-50 disabled:cursor-not-allowed"
                                     placeholder="Enter URL of the image"
                                     required
                                 />
                             </div>
-
-
-
-
-
-
-
-
-
 
 
                             <div className="sm:col-span-3">

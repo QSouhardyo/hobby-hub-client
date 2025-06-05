@@ -8,7 +8,7 @@ const DetailsPage = () => {
         group_image,
         group_quantity,
         expired_date,
-        location,
+        category,
         additional_notes,
         user_name,
         user_image,
@@ -46,7 +46,7 @@ const DetailsPage = () => {
                     </h2>
 
                     <h3 className="mt-6 text-lg text-gray-700">
-                        Pickup Location: {location}
+                        Hobby Category: {category}
                     </h3>
                     <h4 className="mt-4 text-lg font-semibold text-gray-800">
                         Additional Notes:

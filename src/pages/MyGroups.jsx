@@ -46,7 +46,7 @@ const MyGroups = () => {
                                 </div>
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
-                                Pickup Location
+                                Hobby Category
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
                                 Quantity

@@ -8,7 +8,7 @@ const FeaturedCard = ({ group }) => {
         additional_notes,
         user_name,
         user_image,
-        location,
+        category,
         group_image,
     } = group;
 
@@ -32,7 +32,7 @@ const FeaturedCard = ({ group }) => {
                 </div>
                 <h3 className="text-2xl font-semibold text-gray-900">Caprese Salad</h3>
                 <p className="mt-3 font-semibold text-gray-600">
-                    Pickup Location: {location}
+                    Hobby Category: {category}
                 </p>
                 <div>
                     <h4 className="mt-3 text-lg font-semibold text-gray-700">

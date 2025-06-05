@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from "react-router";
 
 const FeaturedCard = ({ group }) => {
@@ -32,7 +33,7 @@ const FeaturedCard = ({ group }) => {
                     </p>
                 </div>
                 <h3 className="text-2xl font-semibold text-gray-900">{group_name}</h3>
-                <p className="mt-3 font-semibold text-gray-600">
+                <p className="mt-3 font-semibold text-red-400">
                     Hobby Category: {category}
                 </p>
                 <div>
@@ -43,6 +44,7 @@ const FeaturedCard = ({ group }) => {
                 </div>
 
                 <div className="mt-4 flex items-center">
+
 
                     <div className="ms-2.5 sm:ms-4">
                         <h4 className="font-semibold text-gray-800">{user_name}</h4>

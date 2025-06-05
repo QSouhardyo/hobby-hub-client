@@ -1,7 +1,7 @@
 import { use, useEffect, useState } from "react";
-import { toast } from "react-toastify";
 import GroupRow from "../components/GroupRow";
 import { AuthContext } from "../providers/AuthProvider";
+import Swal from "sweetalert2";
 
 const MyGroups = () => {
     const [myGroups, setMyGroups] = useState([]);
@@ -14,21 +14,46 @@ const MyGroups = () => {
     }, [user?.email]);
 
     const handleDelete = (id) => {
-        const alert = window.confirm("Are you sure you want to delete this group?");
-        if (alert) {
-            fetch(`http://localhost:3000/group/${id}`, {
-                method: "DELETE",
-            })
-                .then((res) => res.json())
-                .then((data) => {
-                    if (data.deletedCount) {
-                        const filteredArray = myGroups.filter((group) => group._id !== id);
-                        setMyGroups(filteredArray);
-                        toast.success("Group Deleted Successfully");
-                    }
-                });
-        }
+
+        Swal.fire({
+            title: "Are you sure?",
+            text: "You won't be able to revert this!",
+            icon: "warning",
+            showCancelButton: true,
+            confirmButtonColor: "#3085d6",
+            cancelButtonColor: "#d33",
+            confirmButtonText: "Yes, delete it!"
+        }).then((result) => {
+
+            if (result.isConfirmed) {
+
+
+                fetch(`http://localhost:3000/group/${id}`, {
+                    method: 'DELETE'
+                })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.deletedCount) {
+                            Swal.fire({
+                                title: "Deleted!",
+                                text: "Group Deleted Successfully",
+                                icon: "success"
+                            });
+
+
+                            const filteredArray = myGroups.filter((group) => group._id !== id);
+                            setMyGroups(filteredArray);
+                        }
+                    })
+
+
+            }
+        });
+
     };
+
+
+
 
     return (
         <section className="container px-4 mx-auto py-10">

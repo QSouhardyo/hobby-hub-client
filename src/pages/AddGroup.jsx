@@ -208,7 +208,7 @@ const AddGroup = () => {
                                     defaultValue={user?.displayName}
                                     type="text"
                                     name="user_name"
-                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm focus:border-[#ED4C67] focus:ring-[#ED4C67] read-only:opacity-50 read-only:cursor-not-allowed"
+                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm read-only:opacity-50 read-only:cursor-not-allowed"
                                     placeholder="Enter Your Name"
                                 />
                             </div>
@@ -229,7 +229,7 @@ const AddGroup = () => {
                                     type="email"
                                     name="user_email"
                                     defaultValue={user?.email}
-                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm focus:border-[#ED4C67] focus:ring-[#ED4C67] read-only:opacity-50 read-only:cursor-not-allowed"
+                                    className="py-2 px-3 pe-11 block w-full border-gray-200 shadow-sm rounded-lg text-sm  read-only:opacity-50 read-only:cursor-not-allowed"
                                     placeholder="Enter Your Email Address"
                                 />
                             </div>
@@ -244,7 +244,7 @@ const AddGroup = () => {
                             </button>
                             <button
                                 type="submit"
-                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-semibold rounded-lg border border-transparent bg-[#ED4C67] text-white hover:bg-[#B53471] disabled:cursor-not-allowed"
+                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-semibold rounded-lg border border-transparent bg-blue-700 disabled:cursor-not-allowed"
                             >
                                 Create
                             </button>

@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from "react-router";
 
 
@@ -11,7 +12,7 @@ const GroupRow = ({ group, handleDelete }) => {
         expired_date,
         _id,
     } = group;
-    console.log(group);
+
 
 
     return (

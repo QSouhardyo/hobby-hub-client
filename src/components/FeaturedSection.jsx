@@ -21,7 +21,7 @@ const FeaturedSection = ({ allGroups }) => {
             </div>
             {/* Show All btn */}
             <div className="flex justify-center mt-16">
-                <button className="bg-[#ED4C67] hover:bg-[#B53471] px-7 py-3 text-lg hover:cursor-pointer rounded-lg text-white outline-none btn-lg hover:scale-105 transition-transform">
+                <button className="bg-blue-700 px-7 py-3 text-lg hover:cursor-pointer rounded-lg text-white outline-none btn-lg hover:scale-105 transition-transform">
                     <Link to={`/all-groups`}>Show All</Link>
                 </button>
             </div>

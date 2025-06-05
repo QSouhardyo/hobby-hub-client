@@ -59,7 +59,7 @@ const FeaturedCard = ({ group }) => {
                     to={`/group/${_id}`}
                     className="w-full py-3 px-4 inline-flex justify-center items-center gap-x-2 text-sm font-medium rounded-b-xl bg-white text-gray-800 shadow-sm hover:bg-gray-100 disabled:opacity-50 disabled:pointer-events-none "
                 >
-                    View Details
+                    <button className="btn btn-primary text-white font-bold">See More</button>
                 </Link>
             </div>
         </div>

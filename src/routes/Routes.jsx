@@ -9,6 +9,7 @@ import MyGroups from "../pages/MyGroups";
 import Register from "../pages/Register";
 import UpdateGroup from "../pages/UpdateGroup";
 import PrivateRoute from "./PrivateRoute";
+import Error from "../pages/Error";
 
 
 
@@ -72,6 +73,10 @@ const Router = createBrowserRouter([
                 path: "/register",
                 element: <Register />
             },
+            {
+                path: "/*",
+                element: <Error />
+            }
         ],
     },
 ]);

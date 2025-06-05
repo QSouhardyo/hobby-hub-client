@@ -3,7 +3,7 @@ import { Link } from "react-router";
 const FeaturedCard = ({ group }) => {
     const {
         _id,
-        group_quantity,
+        group_members,
         expired_date,
         additional_notes,
         user_name,
@@ -24,7 +24,7 @@ const FeaturedCard = ({ group }) => {
             <div className="p-4 md:p-6">
                 <div className="mb-4 flex gap-4">
                     <p className="inline-flex items-center gap-1.5 py-1.5 px-3 rounded-md text-xs font-semibold bg-gray-100 text-gray-800">
-                        Quantity: {group_quantity}
+                        Max Members: {group_members}
                     </p>
                     <p className="inline-flex items-center gap-1.5 py-1.5 px-3 rounded-md text-xs font-semibold bg-gray-100 text-gray-800">
                         By: {new Date(expired_date).toLocaleDateString()}

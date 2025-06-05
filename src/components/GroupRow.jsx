@@ -3,13 +3,16 @@ import { Link } from "react-router";
 
 const GroupRow = ({ group, handleDelete }) => {
     const {
-        _id,
         group_name,
-        location,
-        group_quantity,
-        expired_date,
+        category,
         additional_notes,
+        group_location,
+        group_members,
+        expired_date,
+        _id,
     } = group;
+    console.log(group);
+
 
     return (
         <tr>
@@ -18,12 +21,23 @@ const GroupRow = ({ group, handleDelete }) => {
             </td>
 
             <td className="px-4 py-4 text-sm text-gray-600  whitespace-nowrap">
-                {location}
+                {category}
             </td>
 
             <td className="px-4 py-4 text-sm text-gray-600  whitespace-nowrap">
-                {group_quantity}
+                <div>
+                    <p className="text-gray-600">{additional_notes?.slice(0, 10)}</p>
+                </div>
             </td>
+
+            <td className="px-4 py-4 text-sm text-gray-600  whitespace-nowrap">
+                {group_location}
+            </td>
+
+            <td className="px-4 py-4 text-sm text-gray-600  whitespace-nowrap">
+                {group_members}
+            </td>
+
             <td className="px-4 py-4 text-sm whitespace-nowrap">
                 <div className="flex items-center gap-x-2">
                     <p
@@ -35,11 +49,7 @@ const GroupRow = ({ group, handleDelete }) => {
                 </div>
             </td>
 
-            <td className="px-4 py-4 text-sm text-gray-600  whitespace-nowrap">
-                <div>
-                    <p className="text-gray-600">{additional_notes?.slice(0, 50)}</p>
-                </div>
-            </td>
+
             <td className="px-4 py-4 text-sm whitespace-nowrap">
                 <div className="flex items-center gap-x-6">
                     <button

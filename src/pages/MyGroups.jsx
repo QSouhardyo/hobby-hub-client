@@ -49,16 +49,16 @@ const MyGroups = () => {
                                 Hobby Category
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
-                                Quantity
+                                Description
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
-                                Expiry Date
+                                Meeting Location
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
-                                Status
+                                Max Members
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
-                                Additional Notes
+                                Start Date
                             </th>
                             <th className="px-4 py-3.5 text-base text-left font-semibold text-gray-700 whitespace-nowrap">
                                 Edit

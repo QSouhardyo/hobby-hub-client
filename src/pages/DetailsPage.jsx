@@ -6,7 +6,7 @@ const DetailsPage = () => {
     const {
         group_name,
         group_image,
-        group_quantity,
+        group_members,
         expired_date,
         category,
         additional_notes,
@@ -32,7 +32,7 @@ const DetailsPage = () => {
                 <div className="sm:order-1">
                     <div className="flex gap-4">
                         <p className="mb-5 text-base inline-flex items-center gap-1.5 py-1.5 px-3 rounded-md font-medium bg-gray-100 text-gray-700">
-                            Quantity: {group_quantity}
+                            Max Members: {group_members}
                         </p>
                         <p className="mb-5 text-base inline-flex items-center gap-1.5 py-1.5 px-3 rounded-md font-medium bg-gray-100 text-gray-700">
                             By: {new Date(expired_date).toLocaleDateString()}
@@ -40,7 +40,7 @@ const DetailsPage = () => {
                     </div>
 
                     <h2 className="text-2xl font-bold md:text-3xl lg:text-4xl lg:leading-tight xl:text-5xl xl:leading-tight text-gray-800">
-                        <p className="hover:text-[#ED4C67] hover:cursor-pointer">
+                        <p className="">
                             {group_name}
                         </p>
                     </h2>

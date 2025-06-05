@@ -4,6 +4,8 @@ import FeaturedCard from "../components/FeaturedCard";
 
 const AllGroups = () => {
     const groups = useLoaderData();
+
+
     return (
         <div>
             <div className="my-10">
@@ -20,7 +22,7 @@ const AllGroups = () => {
                 <div>
                     <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-[85rem] mx-auto">
                         {groups?.map((group) => (
-                            <FeaturedCard group={group} />
+                            <FeaturedCard key={group._id} group={group} />
                         ))}
                     </div>
                 </div>

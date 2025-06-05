@@ -180,7 +180,7 @@ const Navbar = () => {
                                 onClick={handleSignOut}
                                 className="btn bg-blue-700 text-white hover:bg-[#B53471]"
                             >
-                                Sign Out
+                                Logout
                             </button>
                         </div>
                     ) : (

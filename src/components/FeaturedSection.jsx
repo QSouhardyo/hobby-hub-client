@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import FeaturedCard from "./FeaturedCard";
 
 const FeaturedSection = ({ allGroups }) => {
-    console.log(allGroups);
+
     return (
         <div id="groups" className="md:my-16 my-10">
             <div className="text-center space-y-3">

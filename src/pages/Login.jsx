@@ -48,8 +48,8 @@ const Login = () => {
 
                 <div className="w-full px-72 py-8  ">
 
-                    <p className="mt-3 text-xl text-center text-gray-600 ">
-                        Welcome back!
+                    <p className="mt-3 mb-10 text-3xl text-center font-bold  ">
+                        Login Now
                     </p>
 
                     <div

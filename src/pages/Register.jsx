@@ -52,8 +52,8 @@ const Register = () => {
                 <div className="w-full px-6 py-8 md:px-8 lg:px-72">
 
 
-                    <p className="mt-3 text-xl text-center text-gray-600 ">
-                        Get Your Free Account Now.
+                    <p className="mt-3 mb-10 text-3xl text-center font-bold ">
+                        Register Now
                     </p>
 
                     <button
@@ -82,7 +82,7 @@ const Register = () => {
                         </div>
 
                         <span className="w-5/6 px-4 py-3 font-bold text-center">
-                            Sign in with Google
+                            Register with Google
                         </span>
                     </button>
 

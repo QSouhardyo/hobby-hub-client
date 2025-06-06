@@ -1,4 +1,5 @@
 import React from 'react';
+import { Typewriter } from 'react-simple-typewriter';
 
 const PopularCategories = () => {
     const categories = [
@@ -15,7 +16,17 @@ const PopularCategories = () => {
     return (
         <div className="bg-gray-100 py-16 px-4 mb-20">
             <div className="text-center max-w-3xl mx-auto">
-                <h2 className="text-3xl font-bold mb-6">Popular Categories</h2>
+                <h2 className="text-3xl font-bold mb-6">
+                    <Typewriter
+                        words={['Popular Categories', 'Explore Your Passion', 'Find Your Community']}
+                        loop={0}
+                        cursor
+                        cursorStyle="_"
+                        typeSpeed={70}
+                        deleteSpeed={50}
+                        delaySpeed={1500}
+                    />
+                </h2>
                 <p className="text-gray-600 mb-10">
                     Explore groups by your favorite hobbies and discover new interests along the way.
                 </p>

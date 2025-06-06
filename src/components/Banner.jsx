@@ -3,7 +3,7 @@ import React from 'react';
 const Banner = () => {
     return (
         <div className="carousel w-full mt-6 rounded-2xl h-[70vh]">
-            {/* Slide 1 - Drawing & Painting */}
+
             <div id="slide1" className="carousel-item relative w-full">
                 <img
                     src="https://i.ibb.co/XfkXMqdT/drawing.jpg"
@@ -22,7 +22,7 @@ const Banner = () => {
                 </div>
             </div>
 
-            {/* Slide 2 - Cooking */}
+
             <div id="slide2" className="carousel-item relative w-full">
                 <img
                     src="https://i.ibb.co/M5QPNd89/cook.jpg"
@@ -41,7 +41,7 @@ const Banner = () => {
                 </div>
             </div>
 
-            {/* Slide 3 - Reading */}
+
             <div id="slide3" className="carousel-item relative w-full">
                 <img
                     src="https://i.ibb.co/1ff1VCyQ/reading.jpg"

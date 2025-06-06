@@ -58,7 +58,7 @@ const MyGroups = () => {
     return (
         <section className="container px-4 mx-auto py-10">
             <div className="flex items-center gap-x-3">
-                <h2 className="text-2xl font-bold text-gray-800 ">My Groups</h2>
+                <h2 className="text-2xl dark:text-white mx-auto font-bold text-gray-800 ">My Groups</h2>
             </div>
 
             <div className="mt-6 overflow-x-auto">

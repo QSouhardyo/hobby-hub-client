@@ -43,7 +43,7 @@ const UpdateGroup = () => {
 
         <div>
 
-            <div className="max-w-4xl px-4 py-10 sm:px-6 lg:px-8 mx-auto">
+            <div className="max-w-4xl dark:text-black px-4 py-10 sm:px-6 lg:px-8 mx-auto">
                 <div className="bg-white rounded-xl shadow-lg p-4 sm:p-7">
                     <div className="mb-8">
                         <h2 className="text-2xl text-center font-bold text-gray-800">

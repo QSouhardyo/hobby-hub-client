@@ -16,7 +16,7 @@ const Login = () => {
         const email = form.email.value;
         const pass = form.pass.value;
 
-        // Sign in user
+
         try {
             const result = await signInWithEmail(email, pass);
             console.log(result);
@@ -30,7 +30,7 @@ const Login = () => {
         }
     };
 
-    // Google Sign in
+
     const handleGoogleSignIn = async () => {
         try {
             await googleSignIn();
@@ -42,7 +42,7 @@ const Login = () => {
     };
 
     return (
-        <div className="my-10 flex justify-center items-center">
+        <div className="my-10 dark:text-black flex justify-center items-center">
             <div className="flex w-full max-w-sm mx-auto overflow-hidden bg-white rounded-lg  lg:max-w-4xl ">
 
 

@@ -19,7 +19,7 @@ const Register = () => {
         const name = form.name.value;
         const image = form.image.value;
 
-        // Password validation
+
         const hasUppercase = /[A-Z]/.test(pass);
         const hasLowercase = /[a-z]/.test(pass);
         const hasMinLength = pass.length >= 6;
@@ -37,7 +37,7 @@ const Register = () => {
             return;
         }
 
-        // Create user
+
         try {
             await signUpWithEmail(email, pass);
             await updateProfileInfo(name, image);
@@ -45,7 +45,7 @@ const Register = () => {
             toast.success("User registered successfully");
             navigate(from || "/", { replace: true });
         } catch (error) {
-            console.log(error);
+
             toast.error(error.message);
             return;
         }
@@ -57,14 +57,14 @@ const Register = () => {
             toast.success("User registered successfully");
             navigate(from || "/", { replace: true });
         } catch (error) {
-            console.log(error);
+
             toast.error(error.message);
             return;
         }
     };
 
     return (
-        <div className="my-10 flex justify-center items-center">
+        <div className="my-10 dark:text-black flex justify-center items-center">
             <div className="flex w-full max-w-sm mx-auto overflow-hidden bg-white rounded-lg   lg:max-w-4xl ">
                 <div className="w-full px-6 py-8 md:px-8 lg:px-72">
 

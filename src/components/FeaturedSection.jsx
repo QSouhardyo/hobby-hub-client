@@ -11,13 +11,13 @@ const FeaturedSection = ({ allGroups }) => {
                     Dive into exciting hobby communities — explore clubs for painting, running, reading, and more near you!
                 </p>
             </div>
-            {/* Card */}
+
             <div className="mt-10 grid lg:grid-cols-3 gap-8">
                 {allGroups?.slice(0, 6)?.map((group) => (
                     <FeaturedCard key={group._id} group={group} />
                 ))}
             </div>
-            {/* Show All btn */}
+
             <div className="flex justify-center mt-16">
                 <button className="bg-blue-700 px-7 py-3 text-lg hover:cursor-pointer rounded-lg text-white outline-none btn-lg hover:scale-105 transition-transform">
                     <Link to={`/all-groups`}>Show All</Link>

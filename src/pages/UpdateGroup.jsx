@@ -24,7 +24,7 @@ const UpdateGroup = () => {
         const form = new FormData(e.target);
         const data = Object.fromEntries(form);
 
-        fetch(`http://localhost:3000/update-group/${_id}`, {
+        fetch(`https://hobby-hub-server-one-eta.vercel.app/update-group/${_id}`, {
             method: "PUT",
             headers: {
                 "content-type": "application/json",

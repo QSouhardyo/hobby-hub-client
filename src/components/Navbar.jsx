@@ -13,7 +13,7 @@ const Navbar = () => {
             await logOut();
             toast.success("Signed Out Successfully");
         } catch (error) {
-            console.error(error);
+
             toast.error(error.message);
         }
     };

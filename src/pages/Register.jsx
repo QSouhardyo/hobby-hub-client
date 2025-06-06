@@ -124,7 +124,7 @@ const Register = () => {
                                 id="name"
                                 autoComplete="name"
                                 name="name"
-                                className="block w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
+                                className="block dark:bg-white dark:text-black w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
                                 type="text"
                             />
                         </div>
@@ -139,7 +139,7 @@ const Register = () => {
                                 id="photo"
                                 autoComplete="photo"
                                 name="image"
-                                className="block w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
+                                className="block dark:bg-white dark:text-black w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
                                 type="text"
                             />
                         </div>
@@ -154,7 +154,7 @@ const Register = () => {
                                 id="LoggingEmailAddress"
                                 autoComplete="email"
                                 name="email"
-                                className="block w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
+                                className="block dark:bg-white dark:text-black w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
                                 type="email"
                             />
                         </div>
@@ -173,7 +173,7 @@ const Register = () => {
                                 id="loggingPassword"
                                 autoComplete="current-password"
                                 name="pass"
-                                className="block w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
+                                className="block dark:bg-white dark:text-black w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
                                 type="password"
                             />
                         </div>

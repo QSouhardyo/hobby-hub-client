@@ -23,7 +23,7 @@ const Router = createBrowserRouter([
                 path: "/",
                 element: <Home />,
                 loader: () =>
-                    fetch("http://localhost:3000/all-groups"),
+                    fetch("https://hobby-hub-server-one-eta.vercel.app/all-groups"),
             },
             {
                 path: "/group/:id",
@@ -31,13 +31,13 @@ const Router = createBrowserRouter([
                     <DetailsPage />
                 </PrivateRoute>),
                 loader: ({ params }) =>
-                    fetch(`http://localhost:3000/group/${params.id}`),
+                    fetch(`https://hobby-hub-server-one-eta.vercel.app/group/${params.id}`),
             },
             {
                 path: "/all-groups",
                 element: <AllGroups />,
                 loader: () =>
-                    fetch("http://localhost:3000/all-groups"),
+                    fetch("https://hobby-hub-server-one-eta.vercel.app/all-groups"),
             },
             {
                 path: "/add-group",
@@ -63,7 +63,7 @@ const Router = createBrowserRouter([
                     </PrivateRoute>
                 ),
                 loader: ({ params }) =>
-                    fetch(`http://localhost:3000/group/${params.id}`),
+                    fetch(`https://hobby-hub-server-one-eta.vercel.app/group/${params.id}`),
             },
             {
                 path: "/login",

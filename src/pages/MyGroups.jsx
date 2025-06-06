@@ -8,7 +8,7 @@ const MyGroups = () => {
     const { user } = use(AuthContext);
 
     useEffect(() => {
-        fetch(`http://localhost:3000/my-group/${user?.email}`)
+        fetch(`https://hobby-hub-server-one-eta.vercel.app/my-group/${user?.email}`)
             .then((res) => res.json())
             .then((data) => setMyGroups(data));
     }, [user?.email]);
@@ -28,7 +28,7 @@ const MyGroups = () => {
             if (result.isConfirmed) {
 
 
-                fetch(`http://localhost:3000/group/${id}`, {
+                fetch(`https://hobby-hub-server-one-eta.vercel.app/group/${id}`, {
                     method: 'DELETE'
                 })
                     .then(res => res.json())

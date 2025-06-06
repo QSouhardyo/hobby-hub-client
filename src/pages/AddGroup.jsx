@@ -10,7 +10,7 @@ const AddGroup = () => {
         const form = new FormData(e.target);
         const groupData = Object.fromEntries(form);
 
-        fetch("http://localhost:3000/add-group", {
+        fetch("https://hobby-hub-server-one-eta.vercel.app/add-group", {
             method: "POST",
             headers: {
                 "content-type": "application/json",

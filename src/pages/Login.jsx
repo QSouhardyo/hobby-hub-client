@@ -18,13 +18,13 @@ const Login = () => {
 
 
         try {
-            const result = await signInWithEmail(email, pass);
-            console.log(result);
+            await signInWithEmail(email, pass);
+
             navigate(from || "/", { replace: true });
             toast.success("User logged in successfully");
             return;
         } catch (error) {
-            console.log(error);
+
             toast.error(error.message);
             return;
         }
@@ -37,7 +37,8 @@ const Login = () => {
             navigate(from || "/", { replace: true });
             return;
         } catch (error) {
-            console.log(error);
+            toast.error(error.message);
+            return;
         }
     };
 
@@ -103,7 +104,7 @@ const Login = () => {
                                 id="LoggingEmailAddress"
                                 autoComplete="email"
                                 name="email"
-                                className="block w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
+                                className="block dark:bg-white dark:text-black w-full px-4 py-2 text-gray-700 bg-white border rounded-lg"
                                 type="email"
                             />
                         </div>
@@ -111,7 +112,7 @@ const Login = () => {
                         <div className="mt-4">
                             <div className="flex justify-between">
                                 <label
-                                    className="block mb-2 text-sm font-medium text-gray-600 "
+                                    className="block dark:bg-white dark:text-black mb-2 text-sm font-medium text-gray-600 "
                                     htmlFor="loggingPassword"
                                 >
                                     Password

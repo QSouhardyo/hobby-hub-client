@@ -1,12 +1,33 @@
-# React + Vite
+HobbyHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Project Purpose
 
-Currently, two official plugins are available:
+HobbyHub is a platform where people can discover and join local hobby-based groups or create their own. Whether you're into painting, hiking, or gaming, HobbyHub helps build communities around your passions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Live URL
+https://hobby-hub-app-2d53a.web.app/
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Key Features
+-  Firebase Authentication (Email/Password and Google login)
+-  Home page with dark/light theme toggle
+-  Group creation with start date, max members, and location
+-  Protected routes for group management
+-  Responsive design for mobile, tablet, and desktop
+-  Animation support using React Awesome Reveal and Lottie
+-  Toast messages for login/register feedback (no default alerts)
+-  Conditional “Join Group” based on the group start date
+
+
+
+NPM Packages Used
+react
+react-dom
+react-router
+react-icon
+firebase
+sweetalert2
+react-simple-typewriter
+react-awesome-reveal
+tailwindcss
+daisyUi

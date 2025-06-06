@@ -19,10 +19,27 @@ const Register = () => {
         const name = form.name.value;
         const image = form.image.value;
 
+        // Password validation
+        const hasUppercase = /[A-Z]/.test(pass);
+        const hasLowercase = /[a-z]/.test(pass);
+        const hasMinLength = pass.length >= 6;
+
+        if (!hasUppercase) {
+            toast.error("Password must contain at least one uppercase letter.");
+            return;
+        }
+        if (!hasLowercase) {
+            toast.error("Password must contain at least one lowercase letter.");
+            return;
+        }
+        if (!hasMinLength) {
+            toast.error("Password must be at least 6 characters long.");
+            return;
+        }
+
         // Create user
         try {
             await signUpWithEmail(email, pass);
-            // Update user profile
             await updateProfileInfo(name, image);
             setUser({ ...user, displayName: name, photoURL: image });
             toast.success("User registered successfully");

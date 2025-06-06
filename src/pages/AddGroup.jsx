@@ -27,7 +27,7 @@ const AddGroup = () => {
 
     return (
         <div>
-            {/* Form */}
+
             <div className="max-w-4xl px-4 py-10 sm:px-6 lg:px-8 mx-auto">
                 <div className="bg-white rounded-xl shadow-lg p-4 sm:p-7">
                     <div className="mb-8">
@@ -238,13 +238,13 @@ const AddGroup = () => {
                         <div className="mt-5 flex justify-end gap-x-2">
                             <button
                                 type="reset"
-                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-medium rounded-lg border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:cursor-not-allowed"
+                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-bold rounded-lg border border-gray-200 bg-red-600 text-white shadow-sm cursor-pointer"
                             >
                                 Cancel
                             </button>
                             <button
                                 type="submit"
-                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-semibold rounded-lg border border-transparent bg-blue-700 disabled:cursor-not-allowed"
+                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm  rounded-lg border border-transparent bg-blue-700 text-white font-bold cursor-pointer"
                             >
                                 Create
                             </button>

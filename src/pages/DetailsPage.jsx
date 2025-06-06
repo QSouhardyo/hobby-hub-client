@@ -55,11 +55,10 @@ const DetailsPage = () => {
                             {additional_notes}
                         </p>
 
-                        <div className="mt-6 sm:mt-10 flex items-center">
-                            <div className="ms-3 sm:ms-4">
-                                <p className="sm:mb-1 font-semibold text-blue-600 text-xl">{user_name}</p>
-                            </div>
-                        </div>
+                        <h3 className="mt-6 text-lg text-gray-700">
+                            <span className='font-bold'>Group Creator:</span> <span className='text-blue-600 font-semibold'>{user_name}</span>
+                        </h3>
+
 
                         <div className="text-center mt-5">
                             {isExpired ? (

@@ -1,5 +1,5 @@
 import React, { use } from "react";
-import { useLoaderData } from "react-router";
+import { Link, useLoaderData } from "react-router";
 import { AuthContext } from "../providers/AuthProvider";
 import { toast } from "react-toastify";
 
@@ -258,15 +258,17 @@ const UpdateGroup = () => {
                         </div>
 
                         <div className="mt-5 flex justify-end gap-x-2">
-                            <button
-                                type="reset"
-                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-medium rounded-lg border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:cursor-not-allowed"
-                            >
-                                Cancel
-                            </button>
+                            <Link to="/my-groups">
+                                <button
+
+                                    className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-bold rounded-lg border border-gray-200 bg-red-600 text-white shadow-sm cursor-pointer"
+                                >
+                                    Cancel
+                                </button>
+                            </Link>
                             <button
                                 type="submit"
-                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-semibold rounded-lg border border-transparent bg-blue-700 text-white  disabled:cursor-not-allowed"
+                                className="py-2 px-3 inline-flex items-center gap-x-2 text-sm  rounded-lg border border-transparent bg-blue-700 text-white font-bold cursor-pointer"
                             >
                                 Update
                             </button>
